@@ -10,5 +10,3 @@ else:
         fact = fact * i
 
 print("Factorial of", num, "is", fact)
-# Time complexity: O(N)
-# Space complexity: O(1)
