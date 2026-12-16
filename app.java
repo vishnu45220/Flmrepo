@@ -19,7 +19,7 @@ public class Main
      if (n < 2)
        return false;
 
-     // checking the number of divisors b/w 1 and the number n-1
+    
      for (int i = 2; i < n; i++)
        {
      if (n % i == 0)
